@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brow Atelier Praha – islámská úprava obočí, řasy, depilace</title>
+  <meta name="description" content="Brow Atelier v centru Prahy: úprava a laminace obočí, řasy, depilace. Péče respektující islámské tradice. Mluvíme česky, rusky a anglicky.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">
+    <span data-i18n="demo_bar">Ukázkový návrh webu pro Brow Atelier. Texty, ceny a fotky jsou orientační.</span>
+  </div>
+
+  <header class="header" id="top">
+    <a class="logo" href="#top">Brow<span> Atelier</span></a>
+    <nav class="nav" id="nav">
+      <a href="#sluzby" data-i18n="nav_services">Služby</a>
+      <a href="#halal" data-i18n="nav_halal">Halal péče</a>
+      <a href="#vysledky" data-i18n="nav_results">Výsledky</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="cs" class="active">CZ</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ru">RU</button>
+      </div>
+      <a class="btn btn-small" href="#rezervace" data-i18n="cta_book">Objednat se</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Praha 1 · Nové Město</p>
+        <h1 data-i18n-html="hero_title">Your eyebrows,<br><em>but better.</em></h1>
+        <p class="lead" data-i18n="hero_lead">Islámská úprava obočí, laminace, řasy a depilace v klidném prostředí v centru Prahy. Mluvíme česky, rusky a anglicky.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rezervace" data-i18n="cta_book">Objednat se</a>
+          <a class="btn btn-ghost" href="#sluzby" data-i18n="cta_services">Ceník služeb</a>
+        </div>
+        <ul class="badges">
+          <li><strong>100 %</strong> <span data-i18n="badge_rating">hodnocení na firmy.cz</span></li>
+          <li><strong>TOP</strong> <span data-i18n="badge_top">firma 2025</span></li>
+          <li><strong>CZ · RU · EN</strong></li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 400 480" class="hero-art">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f6dde2"/>
+              <stop offset="1" stop-color="#ecc3cd"/>
+            </linearGradient>
+          </defs>
+          <rect x="10" y="10" width="380" height="460" rx="190" fill="url(#g1)"/>
+          <g fill="none" stroke="#8a3d55" stroke-linecap="round">
+            <path d="M95 190 Q140 150 188 172" stroke-width="13"/>
+            <path d="M212 172 Q260 150 305 190" stroke-width="13"/>
+            <path d="M100 255 Q150 225 200 255 Q150 285 100 255 Z" stroke-width="3" fill="#fff8f6"/>
+            <path d="M200 255 Q250 225 300 255 Q250 285 200 255 Z" stroke-width="3" fill="#fff8f6"/>
+            <circle cx="150" cy="255" r="14" fill="#8a3d55" stroke="none"/>
+            <circle cx="250" cy="255" r="14" fill="#8a3d55" stroke="none"/>
+            <path d="M105 245 Q95 232 88 235 M118 238 Q112 224 104 226 M135 235 Q132 220 124 220" stroke-width="2.5"/>
+            <path d="M295 245 Q305 232 312 235 M282 238 Q288 224 296 226 M265 235 Q268 220 276 220" stroke-width="2.5"/>
+          </g>
+          <text x="200" y="400" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="30" fill="#8a3d55">halal beauty in Prague</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="sluzby">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="services_eyebrow">Služby</p>
+        <h2 data-i18n="services_title">Co u nás můžete získat</h2>
+        <p class="note" data-i18n="services_note">Ukázkové ceny. Konečný ceník doplní salon.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="s1_title">Úprava a barvení obočí</h3>
+          <p data-i18n="s1_text">Tvar podle vašeho obličeje, korekce a barva, která drží.</p>
+          <p class="price"><span data-i18n="from">od</span> 600 Kč</p>
+          <a href="#rezervace" class="link" data-book="brow" data-i18n="cta_book">Objednat se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s2_title">Laminace obočí</h3>
+          <p data-i18n="s2_text">Uhlazené, zvednuté a upravené obočí na 4–6 týdnů.</p>
+          <p class="price"><span data-i18n="from">od</span> 1 100 Kč</p>
+          <a href="#rezervace" class="link" data-book="lam" data-i18n="cta_book">Objednat se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s3_title">Řasy: laminace a prodlužování</h3>
+          <p data-i18n="s3_text">Přirozený efekt otevřeného pohledu bez zbytečné zátěže.</p>
+          <p class="price"><span data-i18n="from">od</span> 900 Kč</p>
+          <a href="#rezervace" class="link" data-book="lash" data-i18n="cta_book">Objednat se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s4_title">Pudrové obočí (PMU)</h3>
+          <p data-i18n="s4_text">Permanentní make-up, který šetří čas každé ráno.</p>
+          <p class="price"><span data-i18n="from">od</span> 4 500 Kč</p>
+          <a href="#rezervace" class="link" data-book="pmu" data-i18n="cta_book">Objednat se</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="s5_title">Depilace</h3>
+          <p data-i18n="s5_text">Obličej, ruce, nohy. Šetrně a hygienicky.</p>
+          <p class="price"><span data-i18n="from">od</span> 300 Kč</p>
+          <a href="#rezervace" class="link" data-book="dep" data-i18n="cta_book">Objednat se</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- HALAL -->
+    <section class="section halal" id="halal">
+      <div class="halal-inner">
+        <div>
+          <p class="eyebrow" data-i18n="halal_eyebrow">Halal beauty</p>
+          <h2 data-i18n="halal_title">Péče bez porušení tradic</h2>
+          <p data-i18n="halal_text">Úpravu obočí děláme způsobem, který respektuje islámské zásady. Předem si společně vysvětlíme postup, abyste se cítila jistě a pohodlně.</p>
+        </div>
+        <ul class="ticks">
+          <li data-i18n="halal_1">Postup předem vysvětlíme a odsouhlasíme</li>
+          <li data-i18n="halal_2">Klidné a diskrétní prostředí</li>
+          <li data-i18n="halal_3">Hygiena a jednorázové pomůcky</li>
+          <li data-i18n="halal_4">Domluvíte se česky, rusky i anglicky</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="section" id="vysledky">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="res_eyebrow">Před a po</p>
+        <h2 data-i18n="res_title">Rozdíl je vidět hned</h2>
+        <p class="note" data-i18n="res_note">Ukázka funkce. Na web přijdou skutečné fotky salonu.</p>
+      </div>
+      <div class="ba" id="ba">
+        <div class="ba-layer ba-after">
+          <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="260" fill="#f6dde2"/>
+            <path d="M70 110 Q135 70 205 98" stroke="#6e2e43" stroke-width="15" fill="none" stroke-linecap="round"/>
+            <path d="M195 98 Q265 70 330 110" stroke="#6e2e43" stroke-width="15" fill="none" stroke-linecap="round"/>
+            <text x="200" y="215" text-anchor="middle" font-family="Inter,sans-serif" font-size="16" fill="#8a3d55">PO</text>
+          </svg>
+        </div>
+        <div class="ba-layer ba-before" id="baBefore">
+          <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="260" fill="#efe3df"/>
+            <path d="M68 118 Q100 104 130 106 M150 100 Q175 96 205 108 M70 124 Q110 112 128 118" stroke="#a88a85" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="14 7"/>
+            <path d="M200 106 Q230 98 260 100 M275 104 Q305 108 332 120 M262 112 Q300 112 322 126" stroke="#a88a85" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="14 7"/>
+            <text x="200" y="215" text-anchor="middle" font-family="Inter,sans-serif" font-size="16" fill="#8f726d">PŘED</text>
+          </svg>
+        </div>
+        <div class="ba-handle" id="baHandle"></div>
+        <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Before and after">
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="proc_eyebrow">Jak to probíhá</p>
+        <h2 data-i18n="proc_title">Tři jednoduché kroky</h2>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><h3 data-i18n="p1_t">Vyberete termín</h3><p data-i18n="p1_p">Online za minutu, bez volání a bez čekání na odpověď.</p></li>
+        <li><span>2</span><h3 data-i18n="p2_t">Poradíme s tvarem</h3><p data-i18n="p2_p">Na místě společně zvolíme tvar a barvu, která sedí vám.</p></li>
+        <li><span>3</span><h3 data-i18n="p3_t">Odcházíte spokojená</h3><p data-i18n="p3_p">Dostanete tipy na domácí péči, aby výsledek vydržel co nejdéle.</p></li>
+      </ol>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="rezervace">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="book_eyebrow">Rezervace</p>
+        <h2 data-i18n="book_title">Objednejte se online</h2>
+        <p class="note" data-i18n="book_note">Ukázka. V ostré verzi se termín uloží do kalendáře salonu a přijde vám potvrzení.</p>
+      </div>
+      <form class="form" id="bookForm" novalidate>
+        <label>
+          <span data-i18n="f_service">Služba</span>
+          <select id="fService" required>
+            <option value="brow" data-i18n="s1_title">Úprava a barvení obočí</option>
+            <option value="lam" data-i18n="s2_title">Laminace obočí</option>
+            <option value="lash" data-i18n="s3_title">Řasy: laminace a prodlužování</option>
+            <option value="pmu" data-i18n="s4_title">Pudrové obočí (PMU)</option>
+            <option value="dep" data-i18n="s5_title">Depilace</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="f_date">Datum</span>
+          <input type="date" id="fDate" required>
+        </label>
+        <div class="slots-wrap">
+          <span data-i18n="f_time">Čas</span>
+          <div class="slots" id="slots" role="radiogroup"></div>
+        </div>
+        <label>
+          <span data-i18n="f_name">Jméno</span>
+          <input type="text" id="fName" autocomplete="name" required>
+        </label>
+        <label>
+          <span data-i18n="f_phone">Telefon</span>
+          <input type="tel" id="fPhone" autocomplete="tel" placeholder="+420" required>
+        </label>
+        <p class="error" id="formError" role="alert" hidden></p>
+        <button type="submit" class="btn" data-i18n="f_submit">Rezervovat termín</button>
+      </form>
+      <div class="success" id="success" hidden>
+        <h3 data-i18n="ok_title">Termín je rezervován (ukázka)</h3>
+        <p id="okSummary"></p>
+        <p class="note" data-i18n="ok_note">Tak by vypadalo potvrzení pro vaši klientku.</p>
+        <button class="btn btn-ghost" id="okAgain" data-i18n="ok_again">Zkusit znovu</button>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="kontakt">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow" data-i18n="c_eyebrow">Kontakt</p>
+          <h2 data-i18n="c_title">Najdete nás v centru Prahy</h2>
+          <ul class="contact-list">
+            <li><strong data-i18n="c_addr">Adresa</strong> Opletalova 958/27, 110 00 Praha 1</li>
+            <li><strong data-i18n="c_phone">Telefon</strong> <a href="tel:+420775479574">+420 775 479 574</a></li>
+            <li><strong>Email</strong> <a href="mailto:brow.atelier.cz@gmail.com">brow.atelier.cz@gmail.com</a></li>
+            <li><strong>Instagram</strong> <a href="https://www.instagram.com/brow.atelier.cz" target="_blank" rel="noopener">@brow.atelier.cz</a></li>
+          </ul>
+        </div>
+        <iframe class="map" title="Mapa" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=14.4230%2C50.0790%2C14.4390%2C50.0870&amp;layer=mapnik&amp;marker=50.08306%2C14.43111"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© Brow Atelier · <span data-i18n="foot_demo">Ukázkový návrh webu</span></p>
+  </footer>
+
+  <!-- PACKAGE DRAWER (demo only) -->
+  <button class="pkg-toggle" id="pkgToggle" aria-expanded="false" aria-controls="pkg">
+    <span data-i18n="pkg_btn">Co je v balíčku</span>
+  </button>
+  <aside class="pkg" id="pkg" hidden>
+    <button class="pkg-close" id="pkgClose" aria-label="Close">×</button>
+    <h3 data-i18n="pkg_title">Co dostanete s vlastním webem</h3>
+    <ul>
+      <li data-i18n="pkg_1">Web v češtině, angličtině a ruštině</li>
+      <li data-i18n="pkg_2">Online rezervace 24/7 s volnými termíny</li>
+      <li data-i18n="pkg_3">Ceník, galerie před/po a mapa</li>
+      <li data-i18n="pkg_4">Nastavení Google profilu: klientky vás najdou přes vyhledávání</li>
+      <li data-i18n="pkg_5">Funguje skvěle na mobilu</li>
+      <li data-i18n="pkg_6">Vlastní doména a hosting</li>
+      <li data-i18n="pkg_7">Úpravy textů a cen na požádání</li>
+    </ul>
+    <a class="btn btn-small" href="https://www.instagram.com/" data-i18n="pkg_cta" hidden>Domluvit se</a>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
