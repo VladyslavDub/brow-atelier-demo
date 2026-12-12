@@ -7,7 +7,7 @@ Static one-page website concept for a Prague brow and lash studio. Plain HTML, C
 - Three languages (Czech, English, Russian) with a switcher
 - Services with prices and one-click pre-selection in the booking form
 - Online booking demo: service, date, time slots, confirmation (no backend, demo only)
-- Before/after slider
+- Photo gallery
 - Halal-care section, process steps, contact block with map
 - Mobile-first responsive layout
 
@@ -25,7 +25,7 @@ Push the files to the root of a public repository, then Settings > Pages > Deplo
 
 ## Note
 
-Texts, prices and the before/after images are illustrative placeholders.
+Texts and prices are illustrative placeholders. Photos in `images/` are stock images from Unsplash (free under the Unsplash License) and stand in for the studio's own photos.
 
 ## Author
 

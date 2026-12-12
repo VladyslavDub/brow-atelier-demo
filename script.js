@@ -22,8 +22,8 @@
       halal_text: 'Úpravu obočí děláme způsobem, který respektuje islámské zásady. Předem si společně vysvětlíme postup, abyste se cítila jistě a pohodlně.',
       halal_1: 'Postup předem vysvětlíme a odsouhlasíme', halal_2: 'Klidné a diskrétní prostředí',
       halal_3: 'Hygiena a jednorázové pomůcky', halal_4: 'Domluvíte se česky, rusky i anglicky',
-      res_eyebrow: 'Před a po', res_title: 'Rozdíl je vidět hned',
-      res_note: 'Ukázka funkce. Na web přijdou skutečné fotky salonu.',
+      res_eyebrow: 'Galerie', res_title: 'Naše práce',
+      res_note: 'Ukázkové fotky. Na web přijdou skutečné fotky salonu.',
       proc_eyebrow: 'Jak to probíhá', proc_title: 'Tři jednoduché kroky',
       p1_t: 'Vyberete termín', p1_p: 'Online za minutu, bez volání a bez čekání na odpověď.',
       p2_t: 'Poradíme s tvarem', p2_p: 'Na místě společně zvolíme tvar a barvu, která sedí vám.',
@@ -39,7 +39,7 @@
       foot_demo: 'Ukázkový návrh webu',
       pkg_btn: 'Co je v balíčku', pkg_title: 'Co dostanete s vlastním webem',
       pkg_1: 'Web v češtině, angličtině a ruštině', pkg_2: 'Online rezervace 24/7 s volnými termíny',
-      pkg_3: 'Ceník, galerie před/po a mapa', pkg_4: 'Nastavení Google profilu: klientky vás najdou přes vyhledávání',
+      pkg_3: 'Ceník, galerie prací a mapa', pkg_4: 'Nastavení Google profilu: klientky vás najdou přes vyhledávání',
       pkg_5: 'Funguje skvěle na mobilu', pkg_6: 'Vlastní doména a hosting', pkg_7: 'Úpravy textů a cen na požádání'
     },
     en: {
@@ -61,8 +61,8 @@
       halal_text: 'We shape brows in a way that respects Islamic principles. We explain the procedure beforehand so you feel confident and comfortable.',
       halal_1: 'We explain and agree the procedure in advance', halal_2: 'Calm and discreet atmosphere',
       halal_3: 'Hygienic, single-use tools', halal_4: 'Speak Czech, Russian or English with us',
-      res_eyebrow: 'Before and after', res_title: 'The difference is instant',
-      res_note: 'Feature demo. Real photos from the salon will go here.',
+      res_eyebrow: 'Gallery', res_title: 'Our work',
+      res_note: 'Sample photos. Real salon photos will go here.',
       proc_eyebrow: 'How it works', proc_title: 'Three simple steps',
       p1_t: 'Pick a time', p1_p: 'Online in a minute, no phone calls and no waiting for a reply.',
       p2_t: 'We advise on the shape', p2_p: 'In the studio we choose the shape and colour that suit you.',
@@ -78,7 +78,7 @@
       foot_demo: 'Sample website design',
       pkg_btn: "What's included", pkg_title: 'What you get with your own website',
       pkg_1: 'Site in Czech, English and Russian', pkg_2: 'Online booking 24/7 with free slots',
-      pkg_3: 'Price list, before/after gallery and map', pkg_4: 'Google profile setup: clients find you in search',
+      pkg_3: 'Price list, work gallery and map', pkg_4: 'Google profile setup: clients find you in search',
       pkg_5: 'Looks great on mobile', pkg_6: 'Your own domain and hosting', pkg_7: 'Text and price edits on request'
     },
     ru: {
@@ -100,8 +100,8 @@
       halal_text: 'Мы делаем коррекцию бровей так, чтобы это соответствовало исламским правилам. Заранее объясняем процедуру, чтобы вы чувствовали себя уверенно и комфортно.',
       halal_1: 'Заранее объясняем и согласовываем процедуру', halal_2: 'Спокойная и приватная обстановка',
       halal_3: 'Гигиена и одноразовые инструменты', halal_4: 'Общайтесь по-чешски, по-русски или по-английски',
-      res_eyebrow: 'До и после', res_title: 'Разница видна сразу',
-      res_note: 'Демонстрация функции. Здесь будут настоящие фото салона.',
+      res_eyebrow: 'Галерея', res_title: 'Наши работы',
+      res_note: 'Примерные фото. Здесь будут настоящие фото салона.',
       proc_eyebrow: 'Как это проходит', proc_title: 'Три простых шага',
       p1_t: 'Выбираете время', p1_p: 'Онлайн за минуту, без звонков и ожидания ответа.',
       p2_t: 'Подбираем форму', p2_p: 'В студии вместе выбираем форму и цвет, которые вам подходят.',
@@ -117,7 +117,7 @@
       foot_demo: 'Пример сайта',
       pkg_btn: 'Что входит', pkg_title: 'Что вы получите со своим сайтом',
       pkg_1: 'Сайт на чешском, английском и русском', pkg_2: 'Онлайн-запись 24/7 со свободными окошками',
-      pkg_3: 'Прайс, галерея до/после и карта', pkg_4: 'Настройка Google-профиля: клиентки находят вас в поиске',
+      pkg_3: 'Прайс, галерея работ и карта', pkg_4: 'Настройка Google-профиля: клиентки находят вас в поиске',
       pkg_5: 'Отлично выглядит на телефоне', pkg_6: 'Свой домен и хостинг', pkg_7: 'Правки текстов и цен по запросу'
     }
   };
@@ -144,18 +144,6 @@
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); });
   });
-
-  /* ---------- Before / after slider ---------- */
-  var range = document.getElementById('baRange');
-  var before = document.getElementById('baBefore');
-  var handle = document.getElementById('baHandle');
-  function moveSlider() {
-    var v = range.value;
-    before.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)';
-    handle.style.left = v + '%';
-  }
-  range.addEventListener('input', moveSlider);
-  moveSlider();
 
   /* ---------- Booking ---------- */
   var form = document.getElementById('bookForm');
